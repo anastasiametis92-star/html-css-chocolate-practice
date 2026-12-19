@@ -1,9 +1,56 @@
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-!.vscode/*.code-snippets
-!*.code-workspace
+node_modules/
+jspm_packages/
 
-*.vsix
+# Логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Файли середовища та секретні ключі (дуже важливо для безпеки!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Папки збірки (білди) та кеш
+dist/
+build/
+out/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.out/
+.storybook-out/
+.eslintcache
+.stylelintcache
+
+# Покриття тестами
+coverage/
+*.lcov
+.nyc_output
+
+# Тимчасові файли та кеш пакетних менеджерів
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Системні файли ОС
+.DS_Store
+Thumbs.db
+
+# Налаштування редакторів коду (IDE)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
